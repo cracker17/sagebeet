@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yacht Tasting Menus &amp; Dining Experiences | Sagebeet</title>
+<meta name="description" content="Explore Sagebeet's dining experiences and sample seasonal tasting menus, from sunrise at anchor to an eight-course chef's table. Every menu is built around you.">
+<link rel="canonical" href="https://www.sagebeet.com/experiences.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#3E4A36">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sagebeet">
+<meta property="og:title" content="Tasting Menus &amp; Dining Experiences | Sagebeet">
+<meta property="og:description" content="Sample seasonal menus, from sunrise at anchor to an eight-course chef's table.">
+<meta property="og:url" content="https://www.sagebeet.com/experiences.html">
+<meta property="og:image" content="https://www.sagebeet.com/assets/og-experiences.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sagebeet yacht catering and private chef">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tasting Menus &amp; Dining Experiences | Sagebeet">
+<meta name="twitter:description" content="Sample seasonal menus, from sunrise at anchor to an eight-course chef's table.">
+<meta name="twitter:image" content="https://www.sagebeet.com/assets/og-experiences.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="keywords" content="yacht tasting menu, private chef menu, seasonal menu, chef's table, coastal dining menu, sample catering menu, luxury dining experiences">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   SAGEBEET Coastal Botanical Luxury Design System
+   Fonts: Fraunces (display) · Hanken Grotesk (body)
+   ============================================================ */
+
+:root {
+  /* Palette */
+  --cream:        #F5F0E7;
+  --cream-deep:   #ECE4D5;
+  --paper:        #FBF8F1;
+  --sage:         #6B7A5E;
+  --sage-deep:    #3E4A36;
+  --sage-mist:    #A9B49C;
+  --beet:         #7A2A3A;
+  --beet-deep:    #5E1F2C;
+  --brass:        #B08D57;
+  --brass-soft:   #C9AE7E;
+  --ink:          #2A2C26;
+  --ink-soft:     #54574d;
+
+  /* Type */
+  --display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --body:    'Hanken Grotesk', system-ui, Arial, sans-serif;
+
+  /* Spacing / structure */
+  --maxw: 1240px;
+  --gutter: clamp(1.25rem, 5vw, 4.5rem);
+  --radius: 4px;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--body);
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.65;
+  font-size: clamp(1rem, 0.96rem + 0.2vw, 1.075rem);
+  font-weight: 400;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Subtle paper grain overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.5;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* ---------- Typography ---------- */
+h1, h2, h3, h4 { font-family: var(--display); font-weight: 500; line-height: 1.06; letter-spacing: -0.01em; color: var(--ink); }
+.display-xl { font-size: clamp(2.9rem, 1.6rem + 6vw, 6.2rem); font-weight: 400; letter-spacing: -0.02em; }
+.display-l  { font-size: clamp(2.2rem, 1.3rem + 4vw, 4rem); }
+.display-m  { font-size: clamp(1.8rem, 1.2rem + 2.6vw, 2.9rem); }
+h3 { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.7rem); }
+em, .italic { font-style: italic; }
+
+.eyebrow {
+  font-family: var(--body);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--beet);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.eyebrow::before {
+  content: "";
+  width: 34px; height: 1px;
+  background: var(--brass);
+}
+.eyebrow.center::after {
+  content: "";
+  width: 34px; height: 1px;
+  background: var(--brass);
+}
+.eyebrow.center { justify-content: center; }
+
+.lead { font-size: clamp(1.1rem, 1rem + 0.6vw, 1.4rem); color: var(--ink-soft); line-height: 1.55; }
+
+/* ---------- Layout ---------- */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding-inline: var(--gutter); position: relative; z-index: 2; }
+section { position: relative; z-index: 2; }
+.section-pad { padding-block: clamp(4rem, 3rem + 7vw, 8.5rem); }
+.divider-brass { width: 56px; height: 2px; background: var(--brass); border: 0; margin: 1.6rem 0; }
+.center { text-align: center; }
+.center .divider-brass, .mx-auto { margin-left: auto; margin-right: auto; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  font-family: var(--body); font-weight: 600; font-size: 0.8rem;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  padding: 1.05rem 2.1rem; border-radius: 100px;
+  cursor: pointer; border: 1.5px solid transparent;
+  transition: all 0.4s var(--ease);
+}
+.btn .arrow { transition: transform 0.4s var(--ease); }
+.btn:hover .arrow { transform: translateX(5px); }
+.btn-solid { background: var(--beet); color: var(--paper); }
+.btn-solid:hover { background: var(--beet-deep); transform: translateY(-2px); box-shadow: 0 14px 30px -12px rgba(94,31,44,0.6); }
+.btn-ghost { border-color: currentColor; color: var(--ink); }
+.btn-ghost:hover { background: var(--ink); color: var(--cream); }
+.btn-light { border-color: rgba(245,240,231,0.5); color: var(--cream); }
+.btn-light:hover { background: var(--cream); color: var(--sage-deep); border-color: var(--cream); }
+
+/* ---------- Header / Nav ---------- */
+.mobile-menu { display: none; }
+.site-header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(245,240,231,0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(42,44,38,0.08);
+}
+.nav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-block: 1.05rem; gap: 1rem;
+}
+.brand { display: flex; align-items: center; }
+.brand svg { height: 46px; width: auto; }
+.nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
+.nav-links a {
+  font-size: 0.82rem; font-weight: 500; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--ink-soft);
+  position: relative; padding-block: 0.3rem; transition: color 0.3s;
+}
+.nav-links a::after {
+  content: ""; position: absolute; left: 0; bottom: 0;
+  width: 0; height: 1.5px; background: var(--beet); transition: width 0.35s var(--ease);
+}
+.nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); }
+.nav-links a:hover::after, .nav-links a[aria-current="page"]::after { width: 100%; }
+.nav-cta { margin-left: 0.5rem; }
+.nav-cta .btn { padding: 0.7rem 1.5rem; }
+
+.nav-toggle {
+  display: none; background: none; border: 0; cursor: pointer;
+  width: 44px; height: 44px; position: relative; z-index: 120;
+}
+.nav-toggle span { display: block; width: 26px; height: 2px; background: var(--ink); margin: 5px auto; transition: 0.35s var(--ease); }
+.nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ---------- Hero ---------- */
+.hero { position: relative; overflow: hidden; }
+.hero-grid {
+  display: grid; grid-template-columns: 1.05fr 0.95fr;
+  align-items: center; gap: clamp(2rem, 4vw, 5rem);
+  padding-block: clamp(3rem, 2rem + 5vw, 6.5rem);
+}
+.hero-copy { max-width: 36ch; }
+.hero-copy h1 { margin: 1.4rem 0 1.5rem; }
+.hero-copy .lead { margin-bottom: 2.2rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+.hero-media { position: relative; }
+.hero-media img {
+  width: 100%; height: clamp(360px, 52vh, 620px); object-fit: cover;
+  border-radius: 220px 220px 8px 8px;
+}
+.hero-badge {
+  position: absolute; bottom: -22px; left: -22px;
+  background: var(--sage-deep); color: var(--cream);
+  border-radius: 50%; width: 124px; height: 124px;
+  display: grid; place-content: center; text-align: center;
+  font-family: var(--display); font-size: 0.92rem; line-height: 1.2;
+  border: 1px solid var(--brass);
+  box-shadow: 0 18px 40px -18px rgba(62,74,54,0.7);
+}
+.hero-badge span { display: block; font-family: var(--body); font-size: 0.6rem; letter-spacing: 0.28em; color: var(--brass-soft); margin-top: 4px; }
+
+/* ---------- Generic media / image frames ---------- */
+.frame img { border-radius: 8px; width: 100%; height: 100%; object-fit: cover; }
+.frame-tall img { height: clamp(420px, 60vh, 680px); }
+
+/* ---------- Feature (dark sage) section ---------- */
+.feature-dark { background: var(--sage-deep); color: var(--cream); }
+.feature-dark h2, .feature-dark h3 { color: var(--cream); }
+.feature-dark .lead { color: rgba(245,240,231,0.78); }
+.feature-dark .eyebrow { color: var(--brass-soft); }
+.feature-dark .eyebrow::before, .feature-dark .eyebrow.center::after { background: var(--brass-soft); }
+
+/* ---------- Two-column ---------- */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 4vw, 5rem); align-items: center; }
+.two-col.narrow-text > div { max-width: 46ch; }
+
+/* ---------- Card grids ---------- */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; }
+
+.card {
+  background: var(--paper); border-radius: 8px; padding: 2.2rem;
+  border: 1px solid rgba(42,44,38,0.07);
+  transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease);
+}
+.card:hover { transform: translateY(-6px); box-shadow: 0 26px 50px -28px rgba(42,44,38,0.4); }
+.card .num { font-family: var(--display); font-size: 0.9rem; color: var(--brass); letter-spacing: 0.1em; }
+.card h3 { margin: 0.9rem 0 0.7rem; }
+.card p { color: var(--ink-soft); font-size: 0.98rem; }
+.card .icon { color: var(--sage); margin-bottom: 1.1rem; }
+
+/* Service list card with price */
+.svc-card { display: flex; flex-direction: column; gap: 1rem; }
+.svc-card .price { font-family: var(--display); color: var(--beet); font-size: 1.15rem; }
+.svc-card ul { list-style: none; display: grid; gap: 0.5rem; margin-top: 0.4rem; }
+.svc-card li { position: relative; padding-left: 1.4rem; font-size: 0.95rem; color: var(--ink-soft); }
+.svc-card li::before { content: "✦"; position: absolute; left: 0; color: var(--brass); font-size: 0.75rem; top: 2px; }
+
+/* ---------- Stats ---------- */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; text-align: center; }
+.stat .n { font-family: var(--display); font-size: clamp(2.2rem, 1.5rem + 2.5vw, 3.4rem); color: var(--cream); line-height: 1; }
+.feature-dark .stat .label { color: var(--brass-soft); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; margin-top: 0.7rem; }
+
+/* ---------- Steps ---------- */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+.step .step-num {
+  font-family: var(--display); font-size: 2.4rem; color: var(--brass);
+  border-bottom: 1px solid rgba(176,141,87,0.4); padding-bottom: 0.6rem; margin-bottom: 1rem; display: block;
+}
+.step h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+.step p { color: var(--ink-soft); font-size: 0.95rem; }
+
+/* ---------- Menu list (Experiences) ---------- */
+.menu-block { margin-bottom: 3rem; }
+.menu-row { display: grid; grid-template-columns: 1fr auto; gap: 1rem 2rem; padding: 1.1rem 0; border-bottom: 1px dotted rgba(42,44,38,0.22); align-items: baseline; }
+.menu-row:last-child { border-bottom: 0; }
+.menu-row .dish { font-family: var(--display); font-size: 1.2rem; }
+.menu-row .desc { grid-column: 1 / -1; color: var(--ink-soft); font-size: 0.92rem; margin-top: -0.2rem; }
+.menu-row .tag { color: var(--beet); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; white-space: nowrap; }
+
+/* ---------- Testimonial ---------- */
+.quote { max-width: 60ch; margin-inline: auto; }
+.quote blockquote { font-family: var(--display); font-style: italic; font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.4rem); line-height: 1.3; }
+.quote .cite { margin-top: 1.6rem; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brass); }
+
+/* ---------- FAQ accordion ---------- */
+.faq-list { max-width: 820px; margin-inline: auto; }
+.faq-item { border-bottom: 1px solid rgba(42,44,38,0.15); }
+.faq-q {
+  width: 100%; background: none; border: 0; cursor: pointer; text-align: left;
+  display: flex; justify-content: space-between; align-items: center; gap: 1.5rem;
+  padding: 1.5rem 0; font-family: var(--display); font-size: clamp(1.1rem, 1rem + 0.6vw, 1.4rem); color: var(--ink);
+}
+.faq-q .pm { flex: none; width: 26px; height: 26px; position: relative; }
+.faq-q .pm::before, .faq-q .pm::after { content: ""; position: absolute; background: var(--beet); transition: transform 0.35s var(--ease); }
+.faq-q .pm::before { width: 100%; height: 1.5px; top: 50%; left: 0; transform: translateY(-50%); }
+.faq-q .pm::after  { height: 100%; width: 1.5px; left: 50%; top: 0; transform: translateX(-50%); }
+.faq-item.open .pm::after { transform: translateX(-50%) scaleY(0); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.45s var(--ease); }
+.faq-a-inner { padding-bottom: 1.6rem; color: var(--ink-soft); max-width: 64ch; }
+.faq-item.open .faq-a { max-height: 400px; }
+
+/* ---------- Forms ---------- */
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+.field { display: flex; flex-direction: column; gap: 0.45rem; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; color: var(--ink-soft); }
+.field input, .field select, .field textarea {
+  font-family: var(--body); font-size: 1rem; color: var(--ink);
+  background: var(--paper); border: 1px solid rgba(42,44,38,0.18);
+  border-radius: var(--radius); padding: 0.9rem 1rem; transition: border-color 0.3s, box-shadow 0.3s;
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--sage); box-shadow: 0 0 0 3px rgba(107,122,94,0.15);
+}
+.field textarea { resize: vertical; min-height: 130px; }
+
+/* contact info list */
+.info-list { list-style: none; display: grid; gap: 1.6rem; }
+.info-list .k { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brass); }
+.info-list .v { font-family: var(--display); font-size: 1.25rem; margin-top: 0.2rem; }
+.info-list a:hover { color: var(--beet); }
+
+/* ---------- Page hero (interior pages) ---------- */
+.page-hero { background: var(--sage-deep); color: var(--cream); padding-block: clamp(3.5rem, 3rem + 5vw, 6.5rem); position: relative; overflow: hidden; }
+.page-hero h1 { color: var(--cream); margin: 1.2rem 0 0.8rem; }
+.page-hero .lead { color: rgba(245,240,231,0.8); max-width: 50ch; }
+.page-hero .eyebrow { color: var(--brass-soft); }
+.page-hero .eyebrow::before { background: var(--brass-soft); }
+.page-hero::after {
+  content: ""; position: absolute; right: -120px; top: -80px; width: 380px; height: 380px;
+  border-radius: 50%; background: radial-gradient(circle, rgba(176,141,87,0.18), transparent 70%);
+}
+
+/* breadcrumb */
+.crumbs { font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(245,240,231,0.6); }
+.crumbs a:hover { color: var(--brass-soft); }
+
+/* ---------- CTA strip ---------- */
+.cta-strip { background: var(--beet); color: var(--cream); text-align: center; }
+.cta-strip h2 { color: var(--cream); }
+.cta-strip .lead { color: rgba(245,240,231,0.82); max-width: 52ch; margin-inline: auto; }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--ink); color: rgba(245,240,231,0.7); padding-block: clamp(3rem, 2rem + 4vw, 5rem) 2rem; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 2.5rem; }
+.site-footer h4 { color: var(--cream); font-family: var(--body); font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 1.2rem; font-weight: 600; }
+.site-footer ul { list-style: none; display: grid; gap: 0.7rem; }
+.site-footer a:hover { color: var(--brass-soft); }
+.footer-brand svg { height: 54px; width: auto; }
+.footer-brand p { margin-top: 1.2rem; max-width: 30ch; font-size: 0.94rem; line-height: 1.6; }
+.footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-top: 3rem; padding-top: 1.6rem; border-top: 1px solid rgba(245,240,231,0.15); font-size: 0.8rem; }
+
+/* ---------- Reveal animation ---------- */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); }
+.reveal.in { opacity: 1; transform: none; }
+.reveal.d1 { transition-delay: 0.1s; }
+.reveal.d2 { transition-delay: 0.2s; }
+.reveal.d3 { transition-delay: 0.3s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 1024px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 860px) {
+  .nav-links, .nav-cta.desktop { display: none; }
+  .nav-toggle { display: block; }
+  .mobile-menu {
+    position: fixed; inset: 0; top: 0; z-index: 110;
+    background: var(--sage-deep); color: var(--cream);
+    display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 1.4rem;
+    transform: translateY(-100%); transition: transform 0.5s var(--ease); padding: 2rem;
+  }
+  .mobile-menu.open { transform: translateY(0); }
+  .mobile-menu a { font-family: var(--display); font-size: 1.8rem; color: var(--cream); }
+  .mobile-menu a:hover { color: var(--brass-soft); }
+  .mobile-menu .btn { margin-top: 1rem; }
+
+  .hero-grid, .two-col, .grid-3, .grid-2, .steps, .form-grid { grid-template-columns: 1fr; }
+  .hero-media { order: -1; }
+  .hero-media img { height: clamp(300px, 50vh, 460px); border-radius: 160px 160px 8px 8px; }
+  .hero-copy { max-width: none; }
+  .stats { grid-template-columns: repeat(2, 1fr); gap: 2.2rem; }
+  .grid-3, .grid-2 { gap: 1.2rem; }
+  .two-col .frame-tall img { height: 360px; }
+}
+
+@media (max-width: 480px) {
+  .stats { grid-template-columns: 1fr 1fr; }
+  .hero-badge { width: 100px; height: 100px; font-size: 0.8rem; bottom: -16px; left: 50%; transform: translateX(-50%); }
+  .card { padding: 1.6rem; }
+  .menu-row { grid-template-columns: 1fr; }
+  .menu-row .tag { justify-self: start; }
+}
+
+
+/* uploaded brand logo (light/dark variants) */
+.brand{display:flex;align-items:center;}
+.brand .logo{height:clamp(34px,5.5vw,42px);width:auto;display:block;}
+.brand .logo-light{display:none;}
+.footer-logo{display:inline-block;}
+.footer-logo .logo{height:clamp(42px,8vw,52px);width:auto;display:block;}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Primary">
+    <a href="index.html" class="brand" aria-label="Sagebeet home">
+      <img class="logo logo-dark" src="assets/logo.svg" alt="Sagebeet" width="185" height="42">
+      <img class="logo logo-light" src="assets/logo-light.svg" alt="Sagebeet" width="185" height="42">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="experiences.html" aria-current="page">Experiences</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <span class="nav-cta desktop"><a href="contact.html" class="btn btn-solid">Enquire <span class="arrow">→</span></a></span>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a>
+  <a href="experiences.html">Experiences</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-light">Enquire →</a>
+</div>
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs reveal"><a href="index.html">Home</a> &nbsp;/&nbsp; Experiences</p>
+    <span class="eyebrow reveal d1" style="margin-top:1rem;">Experiences &amp; Menus</span>
+    <h1 class="display-l reveal d1">Menus written by the tide.</h1>
+    <p class="lead reveal d2">Every Sagebeet menu is written from scratch for your trip. The menus below are just a taste of what we do, and yours will be entirely your own.</p>
+  </div>
+</section>
+
+<!-- EXPERIENCES INTRO -->
+<section class="section-pad">
+  <div class="wrap center" style="max-width:60ch; margin-inline:auto;">
+    <span class="eyebrow center reveal">Signature Experiences</span>
+    <h2 class="display-m reveal d1" style="margin:1.1rem 0;">Four ways to spend a day at the table</h2>
+  </div>
+  <div class="wrap grid-2" style="margin-top:3rem;">
+    <article class="card reveal"><span class="num">Morning</span><h3>Sunrise at Anchor</h3><p>Fresh pastries, cold-pressed juices, soft herbs, sea-salt eggs, and slow coffee as the day opens over the water.</p></article>
+    <article class="card reveal d1"><span class="num">Midday</span><h3>Deck-Side Grazing</h3><p>Crudo, chilled soups, market salads, and a raw bar. Light, bright, and made for sun and salt air.</p></article>
+    <article class="card reveal"><span class="num">Golden Hour</span><h3>Sunset Tasting</h3><p>A flowing multi-course dinner timed to the setting sun, paired course by course if you wish.</p></article>
+    <article class="card reveal d1"><span class="num">After Dark</span><h3>The Chef's Table</h3><p>An eight-course journey cooked right in front of you, the full experience of a Sagebeet evening.</p></article>
+  </div>
+</section>
+
+<!-- SAMPLE MENU 1 -->
+<section class="section-pad" style="background:var(--cream-deep);">
+  <div class="wrap" style="max-width:780px; margin-inline:auto;">
+    <div class="center reveal">
+      <span class="eyebrow center">Sample Menu · Summer</span>
+      <h2 class="display-m" style="margin:1.1rem 0 0.4rem;">The Coastal Tasting</h2>
+      <p style="color:var(--ink-soft); font-style:italic; font-family:var(--display);">Five courses · best enjoyed at anchor</p>
+      <hr class="divider-brass mx-auto">
+    </div>
+    <div class="menu-block reveal d1" style="margin-top:2rem;">
+      <div class="menu-row"><span class="dish">Stone Fruit &amp; Burrata</span><span class="tag">First</span><p class="desc">Grilled peach, sea-salt burrata, basil oil, toasted almond.</p></div>
+      <div class="menu-row"><span class="dish">Day-Boat Crudo</span><span class="tag">Second</span><p class="desc">Citrus-cured catch of the day, fennel, chili, finger lime.</p></div>
+      <div class="menu-row"><span class="dish">Saffron Risotto</span><span class="tag">Third</span><p class="desc">Carnaroli rice, saffron, lemon, aged parmesan, herb crumb.</p></div>
+      <div class="menu-row"><span class="dish">Charred Branzino</span><span class="tag">Main</span><p class="desc">Whole-fire branzino, salsa verde, charred greens, new potatoes.</p></div>
+      <div class="menu-row"><span class="dish">Olive Oil Cake</span><span class="tag">Sweet</span><p class="desc">Citrus olive oil cake, crème fraîche, candied zest, sea salt.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SAMPLE MENU 2 -->
+<section class="feature-dark section-pad">
+  <div class="wrap" style="max-width:780px; margin-inline:auto;">
+    <div class="center reveal">
+      <span class="eyebrow center">Sample Menu · Plant-Forward</span>
+      <h2 class="display-m" style="color:var(--cream); margin:1.1rem 0 0.4rem;">The Garden Voyage</h2>
+      <p style="color:rgba(245,240,231,0.7); font-style:italic; font-family:var(--display);">Six courses · fully plant-based on request</p>
+      <hr class="divider-brass mx-auto">
+    </div>
+    <div class="menu-block reveal d1" style="margin-top:2rem;">
+      <div class="menu-row" style="border-color:rgba(245,240,231,0.2);"><span class="dish" style="color:var(--cream);">Heirloom Tomato</span><span class="tag" style="color:var(--brass-soft);">First</span><p class="desc" style="color:rgba(245,240,231,0.65);">Sun-ripened tomato, smoked almond, basil, aged sherry.</p></div>
+      <div class="menu-row" style="border-color:rgba(245,240,231,0.2);"><span class="dish" style="color:var(--cream);">Chilled Pea Velouté</span><span class="tag" style="color:var(--brass-soft);">Second</span><p class="desc" style="color:rgba(245,240,231,0.65);">Garden pea, mint, lemon, olive oil snow.</p></div>
+      <div class="menu-row" style="border-color:rgba(245,240,231,0.2);"><span class="dish" style="color:var(--cream);">Grilled Hearts of Palm</span><span class="tag" style="color:var(--brass-soft);">Third</span><p class="desc" style="color:rgba(245,240,231,0.65);">Charred palm, romesco, capers, herb salad.</p></div>
+      <div class="menu-row" style="border-color:rgba(245,240,231,0.2);"><span class="dish" style="color:var(--cream);">Saffron Cauliflower</span><span class="tag" style="color:var(--brass-soft);">Fourth</span><p class="desc" style="color:rgba(245,240,231,0.65);">Whole-roasted cauliflower, saffron, golden raisin, pine nut.</p></div>
+      <div class="menu-row" style="border-color:rgba(245,240,231,0.2);"><span class="dish" style="color:var(--cream);">Wild Mushroom Orzo</span><span class="tag" style="color:var(--brass-soft);">Main</span><p class="desc" style="color:rgba(245,240,231,0.65);">Toasted orzo, wild mushroom, thyme, truffle, crisp shallot.</p></div>
+      <div class="menu-row" style="border-color:rgba(245,240,231,0.2);"><span class="dish" style="color:var(--cream);">Dark Chocolate &amp; Olive</span><span class="tag" style="color:var(--brass-soft);">Sweet</span><p class="desc" style="color:rgba(245,240,231,0.65);">Bittersweet ganache, olive oil, smoked salt, citrus.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section-pad">
+  <div class="wrap">
+    <div class="center reveal" style="max-width:54ch; margin-inline:auto;">
+      <span class="eyebrow center">A Glimpse</span>
+      <h2 class="display-m" style="margin:1.1rem 0;">Moments from the table</h2>
+    </div>
+    <div class="grid-3 reveal d1" style="margin-top:2.4rem;">
+      <div class="frame" style="height:280px; background:linear-gradient(160deg,var(--sage-mist),var(--sage));"><img src="https://images.pexels.com/photos/3504872/pexels-photo-3504872.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Plated seasonal dish" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="frame" style="height:280px; background:linear-gradient(160deg,var(--brass-soft),var(--beet));"><img src="https://images.pexels.com/photos/34615486/pexels-photo-34615486.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Table set for dinner at golden hour" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="frame" style="height:280px; background:linear-gradient(160deg,var(--cream-deep),var(--sage-mist));"><img src="https://images.pexels.com/photos/37321079/pexels-photo-37321079.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Fresh ingredients on a board" loading="lazy" onerror="this.style.display='none'"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-strip section-pad">
+  <div class="wrap">
+    <h2 class="display-m reveal">Your menu hasn't been written yet.</h2>
+    <p class="lead reveal d1" style="margin:1.2rem auto 2rem;">Tell us your tastes and we'll compose something entirely yours.</p>
+    <a href="contact.html" class="btn btn-light reveal d2">Design my menu <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="Sagebeet home"><img class="logo" src="assets/logo-light.svg" alt="Sagebeet" width="220" height="50"></a>
+        <p>Boutique yacht catering and personal chef services for intimate gatherings and yachting adventures.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="services.html">Yacht Catering</a></li><li><a href="services.html">Private Chef</a></li><li><a href="services.html">Events</a></li><li><a href="services.html">Provisioning</a></li></ul></div>
+      <div><h4>Get in touch</h4><ul><li><a href="mailto:hello@sagebeet.com">hello@sagebeet.com</a></li><li><a href="tel:+13055550142">+1 (305) 555-0142</a></li><li>Miami · Mediterranean · Caribbean</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year">2025</span> Sagebeet. All rights reserved.</span><span>Crafted for those who dine differently.</span></div>
+  </div>
+</footer>
+
+<script>
+/* SAGEBEET interactions */
+(function () {
+  /* Mobile nav */
+  var toggle = document.querySelector('.nav-toggle');
+  var menu = document.querySelector('.mobile-menu');
+  if (toggle && menu) {
+    toggle.addEventListener('click', function () {
+      var open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+    menu.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    });
+  }
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    });
+  });
+
+  /* Scroll reveal */
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* Contact form (demo handler, no backend) */
+  var form = document.querySelector('#enquiry-form');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var note = form.querySelector('.form-note');
+      if (note) {
+        note.textContent = 'Thank you! Your enquiry has been received and our team will reply within 24 hours.';
+        note.style.display = 'block';
+      }
+      form.reset();
+    });
+  }
+
+  /* Footer year */
+  var y = document.querySelector('#year');
+  if (y) y.textContent = new Date().getFullYear();
+})();
+
+</script>
+</body>
+</html>
